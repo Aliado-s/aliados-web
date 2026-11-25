@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aliados IA | Automatización con Inteligencia Artificial</title>
+  <meta name="description" content="Aliados IA — Automatizamos tu negocio con inteligencia artificial. Chatbots avanzados, agentes conversacionales 24/7 para Instagram, WhatsApp y más. Transforma tu empresa hoy." />
+  <meta property="og:title" content="Aliados IA | Automatización con IA" />
+  <meta property="og:description" content="Automatizamos tu negocio con inteligencia artificial. Chatbots avanzados, agentes 24/7, integración multicanal." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@200;300;400&family=Outfit:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <main>
+    <!-- ===== HERO MINIMALISTA =====
+         Fondo con logo incorporado: fondo_aliados_con_logo.png (ALIADO'S + tagline + A a la derecha) -->
+    <section class="hero" id="inicio" aria-label="Sección principal">
+      <div class="hero__bg" aria-hidden="true">
+        <img src="fondo_aliados_con_logo.png" alt="" class="hero__bg-img" loading="eager" fetchpriority="high" />
+        <div class="hero__glow hero__glow--1"></div>
+        <div class="hero__glow hero__glow--2"></div>
+        <div class="hero__bg-overlay"></div>
+        <div class="hero__particles" id="particles"></div>
+      </div>
+      <div class="hero__content">
+        <h1 class="visually-hidden">Aliado's — Simplificamos tu negocio</h1>
+        <div class="hero__ctas">
+          <a href="#contacto" class="btn btn--primary" id="heroContactBtn">
+            Quiero automatizar mi negocio
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <a href="#productos" class="btn btn--ghost" id="heroProductsBtn">Ver productos</a>
+        </div>
+        <!--<div class="hero__stats" role="list" aria-label="Estadísticas clave">
+          <div class="stat" role="listitem">
+            <span class="stat__number" data-target="98">0</span><span class="stat__unit">%</span>
+            <span class="stat__label">Tasa de Respuesta</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat" role="listitem">
+            <span class="stat__number" data-target="24">0</span><span class="stat__unit">/7</span>
+            <span class="stat__label">Disponibilidad</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat" role="listitem">
+            <span class="stat__number" data-target="3">0</span><span class="stat__unit">x</span>
+            <span class="stat__label">Más Ventas</span>
+          </div>
+        </div>-->
+      </div>
+      <a href="#about" class="hero__scroll" aria-label="Desplazarse hacia abajo">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+      </a>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="about section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="about__layout">
+          <div class="about__visual" aria-hidden="true">
+            <div class="about__card-wrapper">
+              <div class="about__ai-card">
+                <div class="ai-card__header">
+                  <div class="ai-card__avatar">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/></svg>
+                  </div>
+                  <div>
+                    <p class="ai-card__name">Agente IA Aliados</p>
+                    <span class="ai-card__status">● En línea</span>
+                  </div>
+                </div>
+                <div class="ai-card__messages">
+                  <div class="msg msg--bot">
+                    <p>¡Hola! Soy tu asistente IA. ¿En qué puedo ayudarte hoy?</p>
+                  </div>
+                  <div class="msg msg--user">
+                    <p>¿Tienen disponibilidad del producto X?</p>
+                  </div>
+                  <div class="msg msg--bot">
+                    <p>¡Claro que sí! El producto X está disponible. ¿Te gustaría que te envíe más información o coordinar una compra? 🚀</p>
+                  </div>
+                </div>
+                <div class="ai-card__typing">
+                  <span></span><span></span><span></span>
+                </div>
+              </div>
+              <div class="about__floating-badge about__floating-badge--1">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+                Integración Instagram
+              </div>
+              <div class="about__floating-badge about__floating-badge--2">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                WhatsApp Integrado
+              </div>
+            </div>
+          </div>
+          <div class="about__text">
+            <div class="section-label" aria-label="Sección">¿Quiénes Somos?</div>
+            <h2 class="section-title" id="about-title">
+              Tu aliado en la era de la <span class="gradient-text">IA</span>
+            </h2>
+            <p class="about__description">
+              En <strong>Aliados IA</strong> somos especialistas en automatización empresarial mediante inteligencia artificial. 
+              Diseñamos y desplegamos agentes conversacionales entrenados con la información de tu negocio para atender, vender y fidelizar clientes de forma autónoma.
+            </p>
+            <p class="about__description">
+              Nos apasiona transformar la forma en que las empresas interactúan con sus clientes, eliminando los tiempos de espera y maximizando cada oportunidad de venta, sin importar la hora del día.
+            </p>
+            <ul class="about__features" aria-label="Características principales">
+              <li class="feature-item">
+                <div class="feature-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                </div>
+                <div>
+                  <strong>Personalizado para tu negocio</strong>
+                  <p>Entrenamos el agente con tu información, productos y tono de marca.</p>
+                </div>
+              </li>
+              <li class="feature-item">
+                <div class="feature-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                </div>
+                <div>
+                  <strong>Disponible 24/7</strong>
+                  <p>Tu negocio nunca duerme. Atención inmediata en todo momento.</p>
+                </div>
+              </li>
+              <li class="feature-item">
+                <div class="feature-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+                </div>
+                <div>
+                  <strong>Multicanal</strong>
+                  <p>WhatsApp, Instagram DM, Facebook Messenger y más.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PRODUCTOS ===== -->
+    <section class="productos section" id="productos" aria-labelledby="productos-title">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-label">Nuestros Productos</div>
+          <h2 class="section-title" id="productos-title">
+            Soluciones de IA para <span class="gradient-text">cada necesidad</span>
+          </h2>
+          <p class="section-subtitle">Elige el plan que mejor se adapta a tu negocio y empieza a automatizar hoy mismo</p>
+        </div>
+
+        <div class="productos__grid" role="list" aria-label="Productos disponibles">
+
+          <!-- Producto 1: Agente Básico -->
+          <article class="producto-card" role="listitem" aria-labelledby="prod-1-title">
+            <div class="producto-card__icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+            </div>
+            <div class="producto-card__badge">Starter</div>
+            <h3 class="producto-card__title" id="prod-1-title">Agente Conversacional</h3>
+            <p class="producto-card__desc">Un asistente IA entrenado con la información de tu negocio para responder preguntas frecuentes, consultas de productos y derivar al equipo humano cuando sea necesario.</p>
+            <ul class="producto-card__features" aria-label="Características incluidas">
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Respuestas automáticas 24/7</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Entrenado con tu catálogo</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Integración WhatsApp</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Panel de estadísticas</li>
+            </ul>
+            <a href="#contacto" class="btn btn--outline btn--full" id="prod1ContactBtn">Solicitar Info</a>
+          </article>
+
+          <!-- Producto 2: Agente Ventas (Destacado) -->
+          <article class="producto-card producto-card--featured" role="listitem" aria-labelledby="prod-2-title">
+            <div class="producto-card__popular">⭐ Más Popular</div>
+            <div class="producto-card__icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+            </div>
+            <div class="producto-card__badge producto-card__badge--featured">Pro</div>
+            <h3 class="producto-card__title" id="prod-2-title">Agente de Ventas IA</h3>
+            <p class="producto-card__desc">Un agente inteligente que no solo responde, sino que califica leads, guía al cliente por el embudo de venta y cierra conversiones de forma autónoma.</p>
+            <ul class="producto-card__features" aria-label="Características incluidas">
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Todo del plan Starter</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Calificación automática de leads</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Integración Instagram DM</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Soporte multimedia (audio/imágenes)</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> CRM integrado</li>
+            </ul>
+            <a href="#contacto" class="btn btn--primary btn--full" id="prod2ContactBtn">Solicitar Info</a>
+          </article>
+
+          <!-- Producto 3: Suite Empresarial -->
+          <article class="producto-card" role="listitem" aria-labelledby="prod-3-title">
+            <div class="producto-card__icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><polyline points="8 21 12 17 16 21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+            </div>
+            <div class="producto-card__badge">Enterprise</div>
+            <h3 class="producto-card__title" id="prod-3-title">Suite Empresarial IA</h3>
+            <p class="producto-card__desc">Solución completa y personalizada para empresas medianas y grandes. Múltiples agentes, flujos complejos, integraciones a medida e informes avanzados.</p>
+            <ul class="producto-card__features" aria-label="Características incluidas">
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Todo del plan Pro</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Múltiples agentes especializados</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Integración con sistemas existentes</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Dashboard ejecutivo avanzado</li>
+              <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Soporte dedicado 24/7</li>
+            </ul>
+            <a href="#contacto" class="btn btn--outline btn--full" id="prod3ContactBtn">Solicitar Info</a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CÓMO FUNCIONA ===== -->
+    <section class="como-funciona section" id="como-funciona" aria-labelledby="como-funciona-title">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-label">El Proceso</div>
+          <h2 class="section-title" id="como-funciona-title">
+            Implementación <span class="gradient-text">simple y rápida</span>
+          </h2>
+          <p class="section-subtitle">En pocos días tu negocio tendrá un equipo de IA trabajando por ti</p>
+        </div>
+
+        <div class="steps" role="list" aria-label="Pasos del proceso">
+          <div class="step" role="listitem">
+            <div class="step__number" aria-hidden="true">01</div>
+            <div class="step__content">
+              <h3>Consulta Inicial</h3>
+              <p>Analizamos tu negocio, canales de comunicación y objetivos para diseñar la solución ideal.</p>
+            </div>
+          </div>
+          <div class="step__connector" aria-hidden="true"></div>
+          <div class="step" role="listitem">
+            <div class="step__number" aria-hidden="true">02</div>
+            <div class="step__content">
+              <h3>Entrenamiento del Agente</h3>
+              <p>Configuramos y entrenamos el agente IA con toda la información de tu negocio, catálogo y tono de marca.</p>
+            </div>
+          </div>
+          <div class="step__connector" aria-hidden="true"></div>
+          <div class="step" role="listitem">
+            <div class="step__number" aria-hidden="true">03</div>
+            <div class="step__content">
+              <h3>Integración</h3>
+              <p>Conectamos el agente a tus canales digitales: WhatsApp Business, Instagram, Facebook y más.</p>
+            </div>
+          </div>
+          <div class="step__connector" aria-hidden="true"></div>
+          <div class="step" role="listitem">
+            <div class="step__number" aria-hidden="true">04</div>
+            <div class="step__content">
+              <h3>¡A trabajar!</h3>
+              <p>Tu agente IA entra en funciones. Seguimos monitoreando y optimizando para mejores resultados.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACTO ===== -->
+    <section class="contacto section" id="contacto" aria-labelledby="contacto-title">
+      <div class="container">
+        <div class="contacto__layout">
+          <div class="contacto__info">
+            <div class="section-label">Contáctanos</div>
+            <h2 class="section-title" id="contacto-title">
+              ¿Listo para <span class="gradient-text">automatizar</span>?
+            </h2>
+            <p class="contacto__desc">
+              Cuéntanos sobre tu negocio y te diseñamos una solución a medida. Respondemos en menos de 24 horas.
+            </p>
+
+            <div class="contacto__channels" aria-label="Canales de contacto">
+              <a href="https://wa.me/5491100000000?text=Hola%2C%20quiero%20saber%20m%C3%A1s%20sobre%20Aliados%20IA" 
+                 class="channel-btn channel-btn--wa" id="contactWhatsappBtn" target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                </svg>
+                <div>
+                  <span class="channel-btn__label">WhatsApp</span>
+                  <span class="channel-btn__sub">Respuesta inmediata</span>
+                </div>
+              </a>
+
+              <a href="https://www.instagram.com/aliados.ia/" 
+                 class="channel-btn channel-btn--ig" id="contactInstagramBtn" target="_blank" rel="noopener noreferrer" aria-label="Contactar por Instagram">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                  <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/>
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                </svg>
+                <div>
+                  <span class="channel-btn__label">Instagram</span>
+                  <span class="channel-btn__sub">@aliados.ia</span>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <div class="contacto__form-wrapper">
+            <form class="contact-form" id="contactForm" novalidate aria-label="Formulario de contacto">
+              <h3 class="contact-form__title">Envíanos un mensaje</h3>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="contact-name">Nombre *</label>
+                  <input type="text" id="contact-name" name="nombre" placeholder="Tu nombre completo" required autocomplete="name" />
+                  <span class="form-error" id="nameError" role="alert"></span>
+                </div>
+                <div class="form-group">
+                  <label for="contact-empresa">Empresa</label>
+                  <input type="text" id="contact-empresa" name="empresa" placeholder="Nombre de tu empresa" autocomplete="organization" />
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="contact-email">Email *</label>
+                  <input type="email" id="contact-email" name="email" placeholder="tu@email.com" required autocomplete="email" />
+                  <span class="form-error" id="emailError" role="alert"></span>
+                </div>
+                <div class="form-group">
+                  <label for="contact-telefono">WhatsApp / Teléfono</label>
+                  <input type="tel" id="contact-telefono" name="telefono" placeholder="+54 9 11 xxxx-xxxx" autocomplete="tel" />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-producto">¿Qué producto te interesa? *</label>
+                <select id="contact-producto" name="producto" required>
+                  <option value="" disabled selected>Selecciona una opción</option>
+                  <option value="starter">Agente Conversacional (Starter)</option>
+                  <option value="pro">Agente de Ventas IA (Pro)</option>
+                  <option value="enterprise">Suite Empresarial IA (Enterprise)</option>
+                  <option value="consulta">Consulta general</option>
+                </select>
+                <span class="form-error" id="productoError" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-mensaje">Mensaje *</label>
+                <textarea id="contact-mensaje" name="mensaje" rows="4" placeholder="Cuéntanos sobre tu negocio y qué te gustaría automatizar..." required></textarea>
+                <span class="form-error" id="mensajeError" role="alert"></span>
+              </div>
+
+              <button type="submit" class="btn btn--primary btn--full" id="submitContactBtn">
+                <span class="btn-text">Enviar mensaje</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+              </button>
+            </form>
+
+            <div class="form-success" id="formSuccess" aria-live="polite" hidden>
+              <div class="form-success__icon" aria-hidden="true">
+                <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+              </div>
+              <h3>¡Mensaje enviado!</h3>
+              <p>Nos pondremos en contacto contigo en las próximas 24 horas. ¡Gracias por confiar en Aliados IA!</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" aria-label="Pie de página">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a href="#inicio" class="navbar__logo" aria-label="Aliados IA - Inicio">
+            <img src="logo_aliados.jpg" alt="Aliados IA" class="logo-img" />
+            <span class="logo-text">Aliados <span class="logo-ia">IA</span></span>
+          </a>
+          <p class="footer__tagline">Automatizando el futuro de los negocios con inteligencia artificial.</p>
+          <div class="footer__social" aria-label="Redes sociales">
+            <a href="https://www.instagram.com/aliados.ia/" target="_blank" rel="noopener noreferrer" class="social-btn" id="footerInstagramBtn" aria-label="Instagram de Aliados IA">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="https://wa.me/5491100000000" target="_blank" rel="noopener noreferrer" class="social-btn" id="footerWhatsappBtn" aria-label="WhatsApp de Aliados IA">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <nav class="footer__nav" aria-label="Navegación del footer">
+          <div class="footer__col">
+            <h4>Empresa</h4>
+            <ul>
+              <li><a href="#about">Nosotros</a></li>
+              <li><a href="#como-funciona">Cómo Funciona</a></li>
+              <li><a href="#contacto">Contacto</a></li>
+            </ul>
+          </div>
+          <div class="footer__col">
+            <h4>Productos</h4>
+            <ul>
+              <li><a href="#productos">Agente Conversacional</a></li>
+              <li><a href="#productos">Agente de Ventas IA</a></li>
+              <li><a href="#productos">Suite Empresarial</a></li>
+            </ul>
+          </div>
+          <div class="footer__col">
+            <h4>Canales</h4>
+            <ul>
+              <li><a href="https://wa.me/5491100000000" target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
+              <li><a href="https://www.instagram.com/aliados.ia/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+
+      <div class="footer__bottom">
+        <p>© <span id="year"></span> Aliados IA. Todos los derechos reservados.</p>
+        <p class="footer__credits">Automatización con ❤️ e Inteligencia Artificial</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== WHATSAPP FLOATING BUTTON ===== -->
+  <a href="https://wa.me/5491100000000?text=Hola%2C%20quiero%20saber%20m%C3%A1s%20sobre%20Aliados%20IA" 
+     class="whatsapp-float" id="whatsappFloat" target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+    <span class="whatsapp-float__tooltip">¡Escríbenos!</span>
+  </a>
+
+  <script src="main.js"></script>
+</body>
+</html>
